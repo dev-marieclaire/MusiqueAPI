@@ -16,7 +16,7 @@ class RecordingController extends Controller
      */
     public function index()
     {
-        $recordings = Recordings::orderBy('recording_year')->paginate(15);
+        $recordings = Recording::orderBy('recording_year')->paginate(15);
         return RecordingResource::collection($recordings);
     }
 
